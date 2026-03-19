@@ -25,7 +25,8 @@
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.0.0",
-    "styled-components": "^6.0.0"
+    "styled-components": "^6.0.0",
+     "sharp": "^0.34.5"
   },
   "devDependencies": {
     "@types/node": "^20",
@@ -40,5 +41,8 @@
   "strapi": {
     "uuid": "f17df79f-481c-4e9b-a188-8e320e670d7e",
     "installId": "caede888cb2688bb238bfcbeba362001242f067d10d80a1f18b761a666da07fe"
-  }
+  },
+"optionalDependencies": {
+  "@img/sharp-linuxmusl-x64": "^0.34.5"
+}
 }

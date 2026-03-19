@@ -27,3 +27,4 @@ EXPOSE 1337
 
 # Start Strapi in develop mode for hot reload
 CMD ["yarn", "develop"]
+
